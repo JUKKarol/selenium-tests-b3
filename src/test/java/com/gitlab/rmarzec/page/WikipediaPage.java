@@ -1,4 +1,4 @@
-package com.gitlab.rmarzec.pages;
+package com.gitlab.rmarzec.page;
 
 import org.openqa.selenium.By;
 

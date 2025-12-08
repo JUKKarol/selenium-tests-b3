@@ -1,16 +1,10 @@
 package com.gitlab.rmarzec.task;
 
-import com.gitlab.rmarzec.framework.utils.DriverFactory;
-import com.gitlab.rmarzec.pages.WikipediaPage;
-import org.openqa.selenium.WebDriver;
+import com.gitlab.rmarzec.page.WikipediaPage;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
-import org.testng.annotations.AfterMethod;
-import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
-import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
 

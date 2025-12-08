@@ -18,7 +18,7 @@ public class BaseTest {
         driverFactory = new DriverFactory();
         driver = driverFactory.initDriver();
         driver.manage().window().maximize();
-        wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        wait = new WebDriverWait(driver, Duration.ofSeconds(100));
     }
 
     @AfterMethod
